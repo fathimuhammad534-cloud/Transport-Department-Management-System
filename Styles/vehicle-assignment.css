@@ -1,0 +1,164 @@
+﻿/* ==================== KPI ICONS & ALERTS ==================== */
+.va-kpi-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+    .va-kpi-head .kpi-label {
+        margin-bottom: 0;
+    }
+
+.va-kpi-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.va-icon-blue {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.va-icon-green {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.va-icon-amber {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.va-icon-red {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.va-alert {
+    font-size: 13.5px;
+    border-radius: 10px;
+    padding: 12px 16px;
+}
+
+/* ==================== TABLE BADGES & CELLS ==================== */
+.va-plate {
+    display: inline-block;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 5px;
+    padding: 2px 7px;
+    margin-top: 3px;
+}
+
+.va-type-pill {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #334155;
+    background: #e2e8f0;
+    border-radius: 999px;
+    padding: 2px 8px;
+    margin-left: 4px;
+}
+
+.va-driver-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.va-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #12233b;
+    color: #dfc07b;
+    font-size: 12px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.va-route-code {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 5px;
+    padding: 1px 6px;
+    margin-right: 4px;
+}
+
+.va-cap-wrap {
+    min-width: 92px;
+}
+
+.va-cap-text {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 4px;
+}
+
+.va-cap-bar {
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.va-cap-fill {
+    height: 100%;
+    background: #2563eb;
+    border-radius: 999px;
+}
+
+/* ==================== EMPTY STATE, FOOTER & MODAL ==================== */
+.va-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #64748b;
+}
+
+    .va-empty i {
+        font-size: 30px;
+        color: #94a3b8;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+.va-table-footer {
+    padding: 12px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    font-size: 12.5px;
+    color: #64748b;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.va-modal-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 5px;
+}

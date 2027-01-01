@@ -1,0 +1,195 @@
+﻿/* ==================== KPI ICONS & ALERTS ==================== */
+.bk-kpi-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+    .bk-kpi-head .kpi-label {
+        margin-bottom: 0;
+    }
+
+.bk-kpi-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    flex-shrink: 0;
+}
+
+.bk-icon-blue {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.bk-icon-green {
+    background: #d1fae5;
+    color: #047857;
+}
+
+.bk-icon-amber {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.bk-icon-teal {
+    background: #ccfbf1;
+    color: #0f766e;
+}
+
+.bk-alert {
+    font-size: 13.5px;
+    border-radius: 10px;
+    padding: 12px 16px;
+}
+
+/* ==================== BOOKING TABLE CELLS & BADGES ==================== */
+.bk-code-badge {
+    display: inline-block;
+    font-family: Consolas, 'Courier New', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #0f172a;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 2px 8px;
+}
+
+.bk-pax-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bk-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #1e3a5f;
+    color: #dfc07b;
+    font-size: 12px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.bk-type-pill {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #334155;
+    background: #e2e8f0;
+    border-radius: 999px;
+    padding: 1px 7px;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+.bk-route-code {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1d4ed8;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 5px;
+    padding: 1px 6px;
+    margin-right: 4px;
+}
+
+.bk-seats-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #0f172a;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 3px 9px;
+    white-space: nowrap;
+}
+
+.bk-fare-free {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #047857;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 6px;
+    padding: 3px 9px;
+    white-space: nowrap;
+}
+
+.bk-fare-paid {
+    display: inline-block;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #0f172a;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 3px 9px;
+    white-space: nowrap;
+}
+
+.btn-action-confirm {
+    color: #047857;
+    border-color: #a7f3d0;
+}
+
+    .btn-action-confirm:hover {
+        background: #ecfdf5;
+        color: #065f46;
+    }
+
+/* ==================== EMPTY STATE, FOOTER & MODAL ==================== */
+.bk-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #64748b;
+}
+
+    .bk-empty i {
+        font-size: 30px;
+        color: #94a3b8;
+        margin-bottom: 8px;
+        display: block;
+    }
+
+.bk-table-footer {
+    padding: 12px 20px;
+    background: #f8fafc;
+    border-top: 1px solid #e2e8f0;
+    font-size: 12.5px;
+    color: #64748b;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+}
+
+.bk-modal-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.bk-hint {
+    font-size: 11.5px;
+    color: #64748b;
+    margin-top: 4px;
+}

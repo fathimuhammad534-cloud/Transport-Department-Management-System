@@ -1,0 +1,427 @@
+﻿:root {
+    --tdms-navy: #112238;
+    --tdms-navy-hover: #1b3454;
+    --tdms-gold: #dfc07b;
+    --tdms-link: #2563eb;
+    --tdms-border: #dce3ec;
+    --tdms-text: #0f172a;
+    --tdms-muted: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: #f4f6f9;
+    color: var(--tdms-text);
+    min-height: 100vh;
+}
+
+.login-wrapper {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* ==================== PANEL KIRI (NAVY BRANDING) ==================== */
+.login-left {
+    position: relative;
+    width: 49%;
+    background: linear-gradient(150deg, #162e48 0%, #0f1f33 52%, #0b1625 100%);
+    color: #ffffff;
+    padding: 46px 52px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.login-bg-art {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    opacity: 0.08;
+}
+
+.left-content {
+    position: relative;
+    z-index: 2;
+}
+
+.brand-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand-logo-lg {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+}
+
+.brand-name-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 27px;
+    font-weight: 600;
+    color: var(--tdms-gold);
+    line-height: 1.15;
+}
+
+.brand-sub-text {
+    font-size: 13.5px;
+    color: #b7c6d8;
+    margin-top: 2px;
+}
+
+.hero-block {
+    margin: 56px 0;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 46px;
+    font-weight: 600;
+    line-height: 1.15;
+    margin: 0 0 14px;
+    color: #f8fafc;
+}
+
+.hero-tag {
+    font-size: 19px;
+    color: #cbd5e1;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    margin-bottom: 22px;
+}
+
+.hero-desc {
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: #b7c6d8;
+    max-width: 490px;
+    margin: 0;
+}
+
+.feature-strip {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding-top: 26px;
+    padding-bottom: 26px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: #dbe4ef;
+    line-height: 1.35;
+}
+
+    .feature-item i {
+        font-size: 21px;
+        color: var(--tdms-gold);
+        flex-shrink: 0;
+    }
+
+.left-footer {
+    font-size: 12px;
+    color: #8fa3bd;
+}
+
+/* ==================== PANEL KANAN (BORANG LOGIN) ==================== */
+.login-right {
+    width: 51%;
+    background: radial-gradient(circle at top right, #ffffff 0%, #f5f7fa 60%, #edf1f6 100%);
+    padding: 28px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.top-help {
+    position: absolute;
+    top: 24px;
+    right: 36px;
+    font-size: 13px;
+    color: var(--tdms-muted);
+}
+
+    .top-help a,
+    .tdms-link {
+        color: var(--tdms-link);
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .top-help a:hover,
+        .tdms-link:hover {
+            text-decoration: underline;
+        }
+
+.login-card {
+    width: 100%;
+    max-width: 470px;
+    background: #ffffff;
+    border: 1px solid #e6ebf2;
+    border-radius: 16px;
+    padding: 40px 42px 36px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.card-brand {
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.card-logo-sm {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 6px;
+}
+
+.card-brand-text {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: #a88743;
+    font-weight: 600;
+}
+
+.card-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 6px;
+    color: var(--tdms-text);
+}
+
+.card-subtitle {
+    text-align: center;
+    font-size: 13.5px;
+    color: var(--tdms-muted);
+    margin-bottom: 24px;
+}
+
+/* Role Switcher Tabs */
+.role-tabs {
+    display: grid;
+    grid-template-columns: 1.25fr 0.78fr 1.15fr;
+    gap: 6px;
+    background: #f1f5f9;
+    padding: 4px;
+    border-radius: 10px;
+    margin-bottom: 22px;
+}
+
+.role-tab {
+    border: none;
+    background: transparent;
+    color: #334155;
+    font-size: 12.2px;
+    font-weight: 600;
+    padding: 9px 8px;
+    border-radius: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+    white-space: nowrap;
+}
+
+    .role-tab:hover {
+        background: rgba(255, 255, 255, 0.7);
+        color: var(--tdms-navy);
+    }
+
+    .role-tab.active {
+        background: var(--tdms-navy);
+        color: #ffffff;
+        box-shadow: 0 2px 6px rgba(17, 34, 56, 0.25);
+    }
+
+/* Form Inputs */
+.field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e293b;
+    margin-bottom: 7px;
+}
+
+.input-wrap {
+    position: relative;
+    margin-bottom: 18px;
+}
+
+    .input-wrap .input-icon-left {
+        position: absolute;
+        left: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #64748b;
+        font-size: 15px;
+        pointer-events: none;
+    }
+
+.tdms-input {
+    width: 100%;
+    height: 44px;
+    padding: 10px 42px;
+    border: 1px solid var(--tdms-border);
+    border-radius: 9px;
+    font-size: 13.8px;
+    color: var(--tdms-text);
+    background-color: #ffffff;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+    .tdms-input:focus {
+        outline: none;
+        border-color: #2563eb;
+        box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+.btn-eye {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-size: 16px;
+    padding: 4px 6px;
+    cursor: pointer;
+}
+
+    .btn-eye:hover {
+        color: var(--tdms-navy);
+    }
+
+.remember-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.tdms-check {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #334155;
+    cursor: pointer;
+}
+
+    .tdms-check input[type="checkbox"] {
+        width: 16px;
+        height: 16px;
+        accent-color: var(--tdms-navy);
+        cursor: pointer;
+    }
+
+.btn-signin {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 46px;
+    background: var(--tdms-navy);
+    color: #ffffff;
+    font-size: 14.5px;
+    font-weight: 600;
+    border-radius: 9px;
+    text-decoration: none;
+    border: none;
+    transition: background 0.15s;
+}
+
+    .btn-signin:hover {
+        background: var(--tdms-navy-hover);
+        color: #ffffff;
+    }
+
+.card-bottom-note {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--tdms-muted);
+    line-height: 1.65;
+}
+
+.card-bottom-register {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #334155;
+}
+
+.login-error {
+    font-size: 12.8px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    margin-bottom: 16px;
+    display: block;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 991.98px) {
+    .login-wrapper {
+        flex-direction: column;
+    }
+
+    .login-left,
+    .login-right {
+        width: 100%;
+    }
+
+    .login-left {
+        padding: 32px 24px 24px;
+    }
+
+    .hero-block {
+        margin: 28px 0;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .feature-strip {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .login-right {
+        padding: 58px 18px 36px;
+    }
+
+    .top-help {
+        right: 20px;
+        top: 18px;
+    }
+
+    .login-card {
+        padding: 30px 24px;
+    }
+
+    .role-tabs {
+        grid-template-columns: 1fr;
+    }
+}
