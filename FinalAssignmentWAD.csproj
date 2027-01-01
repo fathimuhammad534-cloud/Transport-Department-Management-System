@@ -68,6 +68,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Bookings.aspx" />
+    <Content Include="Database\TDMS_Database.sql" />
     <Content Include="Global.asax" />
     <Content Include="Login.aspx" />
     <Content Include="Routes.aspx" />
